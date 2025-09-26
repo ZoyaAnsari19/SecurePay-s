@@ -2,10 +2,10 @@ import Link from 'next/link'
 
 const navigation = {
   company: [
-    { name: 'About Us', href: '#about' },
+    { name: 'About Us', href: '/about' },
     { name: 'Services', href: '#services' },
     { name: 'Features', href: '#features' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Contact', href: '/contact' },
   ],
   support: [
     { name: 'Help Center', href: '#' },

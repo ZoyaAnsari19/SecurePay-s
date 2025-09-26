@@ -53,6 +53,24 @@ export default function Services() {
                 <p className="text-gray-600 leading-relaxed">
                   {service.description}
                 </p>
+                
+                {/* Features List */}
+                {service.features && service.features.length > 0 && (
+                  <div className="space-y-2">
+                    <h4 className="text-sm font-semibold text-gray-700">Key Features:</h4>
+                    <ul className="grid grid-cols-2 gap-1 text-sm text-gray-600">
+                      {service.features.map((feature, featureIndex) => (
+                        <li key={featureIndex} className="flex items-center">
+                          <svg className="w-3 h-3 text-success-500 mr-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                            <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                          </svg>
+                          {feature}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                
                 <div className="pt-2">
                   <button className="text-primary-600 font-medium hover:text-primary-700 transition-colors duration-200 flex items-center space-x-1">
                     <span>Learn more</span>

@@ -32,23 +32,27 @@ export const siteConfig = {
   services: [
     {
       title: "Retailer",
-      description: "Start your digital business with our comprehensive retailer platform",
-      image: "/images/retailer.jpg"
+      description: "Start your digital business with our comprehensive retailer platform. Offer mobile recharges, bill payments, money transfers, and more to your customers.",
+      image: "/images/retailer.jpg",
+      features: ["Mobile Recharge", "Bill Payments", "Money Transfer", "DTH Recharge"]
     },
     {
       title: "Distributor",
-      description: "Expand your reach with our distributor network opportunities",
-      image: "/images/distributor.jpg"
+      description: "Expand your reach with our distributor network opportunities. Manage multiple retailers and earn commissions on their transactions.",
+      image: "/images/distributor.jpg",
+      features: ["Retailer Management", "Commission Tracking", "Reports & Analytics", "Inventory Control"]
     },
     {
       title: "Super Distributor",
-      description: "Lead the market with our super distributor program",
-      image: "/images/super-distributor.jpg"
+      description: "Lead the market with our super distributor program. Control regional operations and maximize your earning potential.",
+      image: "/images/super-distributor.jpg",
+      features: ["Regional Control", "High Commissions", "Priority Support", "Custom Solutions"]
     },
     {
       title: "White Label",
-      description: "Create your own brand with our white label solutions",
-      image: "/images/white-label.jpg"
+      description: "Create your own brand with our white label solutions. Get a complete payment platform under your company branding.",
+      image: "/images/white-label.jpg",
+      features: ["Custom Branding", "Full Platform", "Technical Support", "Revenue Sharing"]
     }
   ]
 }
